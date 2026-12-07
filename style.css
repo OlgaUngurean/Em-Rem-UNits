@@ -28,6 +28,7 @@ main{
     color: #ececec;
     text-align: center;
     background-color: #29292a;
+    margin-left: 20%;
 }
 .read-more-btn{
     width: 50%;
@@ -38,4 +39,11 @@ main{
     border-radius: 14px;
     font-size: 16px;
     margin-top: 20px;
+}
+.card-title{
+    margin-left: 20%;
+}
+.card-description{
+    margin-left: 20%;
+    margin-right: 20%;
 }

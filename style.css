@@ -21,3 +21,21 @@ main{
 .p2{
     font-size: 2rem;
 }
+.card{
+    width: 40%;
+    padding: 20px;
+    border-radius: 10px;
+    color: #ececec;
+    text-align: center;
+    background-color: #29292a;
+}
+.read-more-btn{
+    width: 50%;
+    height: 40px;
+    background-color: #349797;
+    color: black;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    margin-top: 20px;
+}

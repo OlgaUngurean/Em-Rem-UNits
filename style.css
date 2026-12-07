@@ -1,0 +1,14 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.parent{
+    font-size: 16px;
+}
+.child1 {
+    font-size: 2em;
+}
+.child2 {
+    font-size: 4em;
+}

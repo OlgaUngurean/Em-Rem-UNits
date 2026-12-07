@@ -52,3 +52,11 @@ main{
     width: 50vw;
     background-color: lightgreen;
 }
+.text-px{
+    font-size: 15px;
+    padding: 15px;
+}
+.text-vw{
+    font-size: 2.5vw;
+    padding: 2.5vw;
+}
